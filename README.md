@@ -9,8 +9,6 @@ A Retrieval-Augmented Generation (RAG) system built over a fictional insurance c
 3. **Embedding analysis** (`src/embedding_analysis.ipynb`) — PCA/t-SNE visualizations and quantitative cluster-quality metrics (silhouette score, intra/inter-cluster similarity) to sanity-check embedding quality.
 4. **Chat UI** (`app.py`) — a Gradio web interface wrapping the same retrieval + generation pipeline, so you can ask questions without touching a notebook.
 
-See [`PROJECT_NOTES.md`](PROJECT_NOTES.md) for a deeper write-up of the architecture, design decisions, and real issues hit and fixed during development.
-
 ## Stack
 
 Python, LangChain, ChromaDB, `sentence-transformers`, Google Gemini (`langchain-google-genai`), Gradio.
@@ -54,5 +52,4 @@ src/
   chain.ipynb           retrieval + generation chain, tested on real questions
   embedding_analysis.ipynb   embedding-space visualization and quality metrics
 app.py                 Gradio chat UI
-PROJECT_NOTES.md        architecture deep-dive and design-decision writeup
 ```
